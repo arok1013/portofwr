@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio — Aditya Fian Wirayudha</title>
+  <style>
+    :root{
+      --bg-1: #0a0a0f;
+      --bg-2: #111827;
+      --card: rgba(255,255,255,0.06);
+      --glass: rgba(255,255,255,0.08);
+      --accent: linear-gradient(135deg,#4f46e5,#06b6d4);
+      --muted: rgba(255,255,255,0.75);
+      --white: #f3f4f6;
+      --max-width: 1000px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      background: linear-gradient(180deg,var(--bg-1),var(--bg-2));
+      color:var(--white);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      gap:20px;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border-radius:16px;
+      padding:28px;
+      box-shadow:0 8px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(6px);
+    }
+    header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      margin-bottom:18px;
+    }
+    .avatar{
+      width:110px;height:110px;border-radius:14px;background:var(--glass);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;color:var(--muted);
+      border:1px solid rgba(255,255,255,0.06);
+    }
+    .head-info{
+      flex:1;
+    }
+    .name{font-size:26px;font-weight:700;letter-spacing:0.2px;margin:0}
+    .headline{margin:6px 0 0 0;color:rgba(255,255,255,0.85)}
+    .contact{display:flex;gap:12px;margin-top:10px;flex-wrap:wrap}
+    .chip{background:linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));padding:8px 12px;border-radius:999px;font-size:13px;border:1px solid rgba(255,255,255,0.03)}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:20px;
+    }
+
+    /* left column */
+    .card{
+      background:var(--card);
+      padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.04);
+    }
+    h3{margin:0 0 8px 0;font-size:16px}
+    p.small{margin:6px 0;color:var(--muted);font-size:13px}
+    .list{display:flex;flex-direction:column;gap:10px}
+    .skill{display:flex;justify-content:space-between;align-items:center}
+    .bar{height:8px;background:rgba(255,255,255,0.06);border-radius:999px;overflow:hidden;flex:1;margin-left:12px}
+    .bar > i{display:block;height:100%;background:var(--accent)}
+
+    /* right column */
+    .section{margin-bottom:16px}
+    .section .item{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.025);}
+    .item h4{margin:0 0 6px 0}
+    .muted{color:var(--muted);font-size:13px}
+
+    .actions{display:flex;gap:10px;align-items:center}
+    .btn{background:transparent;border:1px solid rgba(255,255,255,0.35);padding:8px 12px;border-radius:10px;cursor:pointer;color:#ffffff;font-weight:600;}
+    .btn.primary{background:var(--accent);color:#08122a;border:none}
+
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr}
+      .avatar{width:84px;height:84px}
+    }
+
+    /* print friendly */
+    @media print{
+  /* warna dasar */
+  body, .container {
+    background: white !important;
+    color: #000 !important;
+  }
+
+  /* paksa SEMUA teks jadi hitam */
+  * {
+    color: #000 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* elemen yang sebelumnya transparan */
+  .card, .item, .chip {
+    background: white !important;
+    border-color: #000 !important;
+  }
+
+  /* bar skill */
+  .bar {
+    background: #000 !important;
+  }
+  .bar > i {
+    background: #000 !important;
+  }
+}
+
+  </style>
+  <style>
+  .pdf-mode, .pdf-mode * {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+</style>
+
+</head>
+<body>
+  <div class="container" id="cv">
+    <header>
+      <div class="avatar">
+  <img src="img/1.jpg" alt="Foto Profil" style="width:100%;height:100%;border-radius:14px;object-fit:cover;">
+</div>
+
+      <div class="head-info">
+        <h1 class="name">Aditya Fian Wirayudha</h1>
+        <div class="headline">Fresh Graduate S1 Bisnis Digital<br><span style='font-size:14px;color:rgba(255,255,255,0.85)'>Universitas dr. Soebandi Jember</span><br><span style='font-size:13px;color:rgba(255,255,255,0.75)'>Fakultas Ekonomi dan Bisnis</span><br><span style='font-size:13px;color:rgba(255,255,255,0.75)'>Program Studi Bisnis Digital</span></div>
+        <div class="contact">
+          <div class="chip">085117315388</div>
+          <div class="chip">fianwirayudha@gmail.com</div>
+          <div class="chip">Perumahan Tegal Besar Permai I Blok EZ 5</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" id="printBtn">Export PDF</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <aside>
+        <div class="card">
+          <h3>Data Pribadi</h3>
+          <p class="small"><strong>Nama:</strong> Aditya Fian Wirayudha</p>
+          <p class="small"><strong>Tanggal Lahir:</strong> 13 Juli 2002</p>
+          <p class="small"><strong>Alamat:</strong> Perumahan Tegal Besar Permai I Blok EZ 5</p>
+          <p class="small"><strong>Jenis Kelamin:</strong> Laki - Laki</p>
+          <p class="small"><strong>Kewarganegaraan:</strong> Indonesia</p>
+          <p class="small"><strong>Status:</strong> Belum Menikah</p>
+
+          <hr style="opacity:0.04;margin:12px 0" />
+
+          <h3>Pendidikan</h3>
+          <p class="small"><strong>Sarjana Bisnis Digital</strong><br>Universitas dr. Soebandi Jember<br>2021 – 2025<br>IPK: 3.73/4.00</p>
+
+          <hr style="opacity:0.04;margin:12px 0" />
+
+          <h3>Keahlian</h3>
+          <div class="list">
+            <div class="skill"><span>Analisis Pasar & Trend</span><div class="bar"><i style="width:85%"></i></div></div>
+            <div class="skill"><span>Pengolahan Data</span><div class="bar"><i style="width:90%""></i></div></div>
+            <div class="skill"><span>Perencanaan Strategi Bisnis</span><div class="bar"><i style="width:80%"></i></div></div>
+            <div class="skill"><span>Kerja Team & Kolaborasi</span><div class="bar"><i style="width:88%"></i></div></div>
+          </div>
+
+        </div>
+      </aside>
+
+      <main>
+        <div class="section">
+          <div class="item">
+            <h3>Ringkasan</h3>
+            <p class="muted">Fresh Graduate S1 Bisnis Digital dengan pengalaman riset pasar, pengembangan website untuk UKM, dan kemampuan analitis yang kuat. Berkomitmen mendukung pengembangan strategi bisnis melalui pemahaman data dan kebutuhan pasar.</p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Pengalaman</h3>
+          <div class="item" style="margin-top:8px">
+            <h4>Pengembang Website Desa Jenggawah</h4>
+            <div class="muted">2023</div>
+            <p class="small">Mengembangkan website sistem informasi desa untuk menampilkan profil, layanan, dan berita desa. Mengatur struktur informasi dan tampilan agar mudah digunakan masyarakat.</p>
+          </div>
+
+          <div class="item" style="margin-top:10px">
+            <h4>Pengembang Website UKM Kampus</h4>
+            <div class="muted">2022</div>
+            <p class="small">Membuat website UKM untuk kebutuhan publikasi kegiatan dan pendaftaran anggota. Bertanggung jawab pada desain antarmuka serta penyusunan konten digital.</p>
+          </div>
+
+          <div class="item" style="margin-top:10px">
+            <h4>Riset Pasar UMKM – Analisis Perilaku Konsumen</h4>
+            <div class="muted">2024</div>
+            <p class="small">Melakukan survei dan analisis data sederhana untuk memberikan rekomendasi strategi pemasaran serta membantu UMKM memahami kebutuhan dan preferensi pelanggan.</p>
+          </div>
+
+          <div class="item" style="margin-top:10px">
+            <h4>Divisi Publikasi & Dokumentasi Event Kampus</h4>
+            <div class="muted">2022 – 2024</div>
+            <p class="small">Mengelola publikasi acara kampus melalui poster, konten digital, dan penyebaran informasi. Berkontribusi meningkatkan engagement dan partisipasi mahasiswa.</p>
+          </div>
+
+          <div class="item" style="margin-top:10px">
+            <h4>Proyek Skripsi – Pengembangan Undangan Digital Berbasis Website</h4>
+            <div class="muted">2025</div>
+            <p class="small">Merancang dan membangun undangan digital menggunakan metode Design Thinking, mulai dari analisis kebutuhan pengguna hingga implementasi prototipe.</p>
+          </div>
+
+        </div>
+
+        <div class="section">
+          <h3>Proyek Akademik & Organisasi</h3>
+          <div class="item" style="margin-top:8px">
+            <h4>Partisipasi dalam komunitas kolaborasi dan inovasi digital</h4>
+            <p class="small">Terlibat dalam proyek bersama teman-teman kampus fokus pada solusi digital untuk masalah lokal.</p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Informasi Tambahan</h3>
+          <div class="item" style="margin-top:8px">
+            <p class="small">Siap bekerja sebagai fresh graduate dengan minat pada analisis pasar, pengembangan strategi bisnis, dan pemanfaatan teknologi digital.</p>
+          </div>
+        </div>
+
+      </main>
+    </div>
+
+    <footer style="margin-top:18px;display:flex;justify-content:space-between;align-items:center">
+      <div class="muted">fianwirayudha@gmail.com</div>
+      <div class="muted">© Aditya Fian Wirayudha</div>
+    </footer>
+  </div>
+
+<!-- CDN html2pdf -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+  const printBtn = document.getElementById('printBtn');
+
+  printBtn.addEventListener("click", () => {
+    const cv = document.getElementById("cv");
+
+    // ACTIVATE PDF MODE (ubah warna jadi hitam-putih)
+    cv.classList.add("pdf-mode");
+
+    const opt = {
+      margin: 0.3,
+      filename: "Portofolio-Aditya-Fian-Wirayudha.pdf",
+      image: { type: "jpeg", quality: 1 },
+      html2canvas: { scale: 2, useCORS: true },
+      jsPDF: { unit: "mm", format: "a4", orientation: "portrait" }
+    };
+
+    // Render dan download
+    html2pdf().set(opt).from(cv).save().then(() => {
+      // Kembalikan tampilan ke normal
+      cv.classList.remove("pdf-mode");
+    });
+  });
+</script>
+
+</body>
+</html>
